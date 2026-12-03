@@ -39,6 +39,30 @@ projects:
     nuget: Runna
     status: preview
 
+  - id: judy
+    name: Nullean.Judy
+    tagline: Search relevance for Elasticsearch. Rated queries, ranking metrics and an LLM judge, in one native binary.
+    url: https://judy.nullean.net
+    repo: nullean/judy
+    nuget: Nullean.Judy.Cli
+    status: preview
+
+  - id: silk
+    name: Nullean.Silk
+    tagline: Agentic evals from one CLI. Drives the real agent on your scenarios, checks the facts, then asks a judge.
+    url: https://silk.nullean.net
+    repo: nullean/silk
+    nuget: Nullean.Silk.Cli
+    status: preview
+
+  - id: entities
+    name: Nullean.Entities
+    tagline: Executable specifications for .NET. Declare a rule once, then validate, generate, test and monitor from it.
+    url: https://entities.nullean.net
+    repo: nullean/entities
+    nuget: Nullean.Entities
+    status: preview
+
   - id: assembly-differ
     name: assembly-differ
     tagline: Public API diffs for .NET. Suggests the version bump, labels pull requests, and shows agents what a package update breaks in their code.
